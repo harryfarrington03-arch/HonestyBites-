@@ -1,0 +1,435 @@
+{
+  "design_system": {
+    "name": "HonestyBites",
+    "version": "1.0.0",
+    "updated": "2026-01-28",
+    "product_story": "Premium, honest food culture with warmth and craft. The experience should feel authentic, inviting, and trustworthy while celebrating taste, texture, and provenance.",
+    "design_principles": [
+      "Warmth with restraint: use terracotta warmth against refined neutrals.",
+      "Crafted clarity: typography and spacing should feel editorial and intentional.",
+      "Food-first storytelling: imagery and hierarchy should highlight ingredients and makers.",
+      "Premium trust: use disciplined grids, generous whitespace, and consistent alignment.",
+      "Friendly confidence: approachable tone without sacrificing elegance."
+    ],
+    "brand_personality": {
+      "traits": [
+        "approachable",
+        "authentic",
+        "premium",
+        "trustworthy",
+        "food-focused"
+      ],
+      "voice": {
+        "tone": "Warm, grounded, and honest.",
+        "microcopy_style": "Short, clear phrases with gentle encouragement. Avoid hype."
+      }
+    },
+    "color": {
+      "accent": {
+        "primary": "#E07856",
+        "hover": "#D26A4A",
+        "active": "#C35C3D",
+        "subtle": "#F7E0D6",
+        "contrast_text": "#FFFFFF"
+      },
+      "neutrals": {
+        "ink": "#2B1E19",
+        "charcoal": "#3B2B25",
+        "muted": "#6F5C54",
+        "soft": "#A89B93",
+        "border": "#E6D9CF",
+        "surface": "#FFFFFF",
+        "surface_alt": "#F2E9E2",
+        "background": "#F8F3EE"
+      },
+      "supporting": {
+        "clay": "#C96F54",
+        "sand": "#E9D6C8",
+        "honey": "#C48A3A",
+        "sage": "#5C7A63",
+        "berry": "#9C4B4B"
+      },
+      "states": {
+        "success": "#5C7A63",
+        "warning": "#C48A3A",
+        "error": "#B0453C",
+        "info": "#5A6A7A"
+      },
+      "gradients": [
+        {
+          "name": "warm_wash",
+          "stops": [
+            "#FDF7F3",
+            "#F6ECE5"
+          ],
+          "angle": 180
+        }
+      ]
+    },
+    "typography": {
+      "fonts": {
+        "display": "Fraunces, 'Times New Roman', serif",
+        "body": "Inter, 'Helvetica Neue', Arial, sans-serif"
+      },
+      "scale": {
+        "xs": 12,
+        "sm": 14,
+        "base": 16,
+        "lg": 18,
+        "xl": 20,
+        "2xl": 24,
+        "3xl": 30,
+        "4xl": 36,
+        "5xl": 44,
+        "6xl": 56
+      },
+      "line_height": {
+        "tight": 1.1,
+        "snug": 1.25,
+        "normal": 1.5,
+        "relaxed": 1.7
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      },
+      "letter_spacing": {
+        "display": -0.02,
+        "heading": -0.01,
+        "body": 0
+      },
+      "usage": {
+        "h1": {
+          "font": "display",
+          "size": "5xl",
+          "line_height": "tight",
+          "weight": "semibold"
+        },
+        "h2": {
+          "font": "display",
+          "size": "4xl",
+          "line_height": "snug",
+          "weight": "semibold"
+        },
+        "h3": {
+          "font": "display",
+          "size": "3xl",
+          "line_height": "snug",
+          "weight": "semibold"
+        },
+        "h4": {
+          "font": "display",
+          "size": "2xl",
+          "line_height": "snug",
+          "weight": "medium"
+        },
+        "body": {
+          "font": "body",
+          "size": "base",
+          "line_height": "normal",
+          "weight": "regular"
+        },
+        "caption": {
+          "font": "body",
+          "size": "sm",
+          "line_height": "normal",
+          "weight": "regular"
+        }
+      }
+    },
+    "spacing": {
+      "base_unit": 4,
+      "scale": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48,
+        64,
+        80,
+        96
+      ],
+      "layout_gaps": {
+        "section_vertical": 64,
+        "content_vertical": 32,
+        "component_gap": 16
+      }
+    },
+    "layout": {
+      "grid": {
+        "columns": 12,
+        "gutter": 24,
+        "margin": 24,
+        "max_width": 1200
+      },
+      "breakpoints": {
+        "xs": 360,
+        "sm": 600,
+        "md": 900,
+        "lg": 1200,
+        "xl": 1440
+      },
+      "container": {
+        "padding_x": {
+          "mobile": 20,
+          "tablet": 24,
+          "desktop": 32
+        },
+        "padding_y": {
+          "default": 48
+        }
+      }
+    },
+    "shape": {
+      "radius": {
+        "sm": 6,
+        "md": 12,
+        "lg": 20,
+        "pill": 999
+      },
+      "border": {
+        "width": 1,
+        "color": "neutrals.border"
+      }
+    },
+    "elevation": {
+      "level_0": "none",
+      "level_1": "0 1px 2px rgba(43, 30, 25, 0.08)",
+      "level_2": "0 6px 16px rgba(43, 30, 25, 0.12)",
+      "level_3": "0 12px 32px rgba(43, 30, 25, 0.16)"
+    },
+    "motion": {
+      "durations_ms": {
+        "fast": 120,
+        "base": 180,
+        "slow": 240
+      },
+      "easing": {
+        "standard": "cubic-bezier(0.2, 0.0, 0.0, 1.0)",
+        "emphasized": "cubic-bezier(0.2, 0.0, 0.0, 1.2)"
+      }
+    },
+    "interactive": {
+      "focus_ring": {
+        "color": "color.accent.subtle",
+        "outline": "2px solid #E07856",
+        "offset": 2
+      },
+      "disabled": {
+        "opacity": 0.5,
+        "cursor": "not-allowed"
+      }
+    },
+    "imagery": {
+      "style": "Natural light, warm tones, shallow depth of field. Prioritize ingredients, texture, and human hands.",
+      "treatment": "Slightly desaturated highlights, warm midtones, minimal post-processing.",
+      "framing": "Close-up and tabletop angles with negative space for overlays."
+    },
+    "iconography": {
+      "style": "Simple line icons with rounded terminals and consistent stroke weight.",
+      "stroke_width": 1.5,
+      "corner_radius": "soft",
+      "color_usage": "Use neutrals for default and accent color for emphasis only."
+    },
+    "components": {
+      "app_header": {
+        "structure": "Logo left, nav centered, primary action right.",
+        "height": 72,
+        "background": "neutrals.surface",
+        "border_bottom": "1px solid neutrals.border",
+        "typography": "body",
+        "interaction": "Sticky on scroll with subtle shadow level_1."
+      },
+      "hero_section": {
+        "structure": "Two-column layout with headline, subhead, CTAs, and feature list.",
+        "background": "color.gradients.warm_wash",
+        "spacing": "Generous top and bottom padding (80-96).",
+        "typography": "Display headline with body subhead.",
+        "cta": "Primary terracotta button plus secondary ghost button."
+      },
+      "primary_button": {
+        "shape": "radius.md",
+        "height": 48,
+        "padding_x": 24,
+        "background": "color.accent.primary",
+        "text_color": "color.accent.contrast_text",
+        "hover": "color.accent.hover",
+        "active": "color.accent.active",
+        "disabled": "interactive.disabled",
+        "typography": "body medium"
+      },
+      "secondary_button": {
+        "shape": "radius.md",
+        "height": 48,
+        "padding_x": 24,
+        "background": "neutrals.surface",
+        "border": "1px solid neutrals.border",
+        "text_color": "neutrals.ink",
+        "hover": "neutrals.surface_alt",
+        "active": "neutrals.border"
+      },
+      "text_button": {
+        "background": "transparent",
+        "text_color": "color.accent.primary",
+        "hover": "underline",
+        "padding_x": 0
+      },
+      "badge": {
+        "shape": "radius.pill",
+        "padding": "4px 10px",
+        "background": "color.accent.subtle",
+        "text_color": "color.accent.primary",
+        "typography": "caption medium"
+      },
+      "card": {
+        "background": "neutrals.surface",
+        "border": "1px solid neutrals.border",
+        "radius": "radius.lg",
+        "shadow": "elevation.level_1",
+        "padding": 24,
+        "spacing": "16 between elements"
+      },
+      "feature_card": {
+        "inherits": "card",
+        "accent": "Left border or icon in accent color.",
+        "typography": "h4 title with body text."
+      },
+      "menu_item_card": {
+        "structure": "Image on top or left, title, description, price, tag.",
+        "image_ratio": "4:3",
+        "price_style": "semibold in accent color"
+      },
+      "review_card": {
+        "structure": "Rating, quote, author, location.",
+        "background": "neutrals.surface_alt",
+        "quote_style": "Display font for short quotes."
+      },
+      "list": {
+        "spacing": "8-12 between items",
+        "icon": "Small accent bullet or checkmark"
+      },
+      "input_field": {
+        "height": 48,
+        "radius": "radius.md",
+        "background": "neutrals.surface",
+        "border": "1px solid neutrals.border",
+        "placeholder": "neutrals.soft",
+        "focus": "accent outline",
+        "error": "border color error"
+      },
+      "textarea": {
+        "min_height": 120,
+        "radius": "radius.md",
+        "padding": 16,
+        "border": "1px solid neutrals.border"
+      },
+      "select": {
+        "height": 48,
+        "radius": "radius.md",
+        "indicator": "Chevron icon, neutral color"
+      },
+      "checkbox": {
+        "size": 18,
+        "radius": 4,
+        "checked_color": "color.accent.primary",
+        "border": "1px solid neutrals.border"
+      },
+      "radio": {
+        "size": 18,
+        "checked_color": "color.accent.primary",
+        "border": "1px solid neutrals.border"
+      },
+      "toggle": {
+        "width": 40,
+        "height": 24,
+        "track_off": "neutrals.border",
+        "track_on": "color.accent.primary",
+        "thumb": "neutrals.surface"
+      },
+      "tabs": {
+        "style": "Text tabs with accent underline and subtle hover.",
+        "spacing": "24 between tabs",
+        "active": "accent underline"
+      },
+      "breadcrumb": {
+        "style": "Muted text with accent for current page.",
+        "separator": "/"
+      },
+      "pagination": {
+        "style": "Rounded buttons, minimal borders.",
+        "active": "accent background"
+      },
+      "modal": {
+        "radius": "radius.lg",
+        "shadow": "elevation.level_3",
+        "backdrop": "rgba(43, 30, 25, 0.4)",
+        "padding": 32
+      },
+      "toast": {
+        "radius": "radius.md",
+        "shadow": "elevation.level_2",
+        "background": "neutrals.surface",
+        "border": "1px solid neutrals.border"
+      },
+      "tooltip": {
+        "background": "neutrals.ink",
+        "text_color": "neutrals.surface",
+        "radius": "radius.sm",
+        "padding": "6px 10px"
+      },
+      "navbar_links": {
+        "typography": "body medium",
+        "color": "neutrals.charcoal",
+        "hover": "accent underline"
+      },
+      "footer": {
+        "background": "neutrals.surface_alt",
+        "text_color": "neutrals.muted",
+        "spacing": "Large top padding (64)"
+      },
+      "divider": {
+        "height": 1,
+        "color": "neutrals.border"
+      },
+      "tag_chip": {
+        "background": "neutrals.surface_alt",
+        "border": "1px solid neutrals.border",
+        "radius": "radius.pill",
+        "padding": "6px 12px",
+        "text_color": "neutrals.charcoal"
+      },
+      "search_bar": {
+        "height": 52,
+        "radius": "radius.pill",
+        "background": "neutrals.surface",
+        "border": "1px solid neutrals.border",
+        "icon": "left search icon, neutral color"
+      },
+      "pricing_table": {
+        "structure": "Three-column cards with one highlighted plan.",
+        "highlight": "accent border and subtle background wash"
+      },
+      "stats": {
+        "number_style": "display font, 2xl or 3xl",
+        "label_style": "caption, muted"
+      }
+    },
+    "content_guidelines": {
+      "headlines": "Benefit-led and concise. Use sentence case.",
+      "body": "Informative, grounded, minimal adjectives.",
+      "cta": "Action + outcome (e.g., 'Browse honest spots')."
+    },
+    "accessibility": {
+      "contrast": "Maintain WCAG AA for text. Use accent color primarily for emphasis, not long body text.",
+      "focus": "Visible focus states on all interactive elements.",
+      "touch_targets": "Minimum 44px height for touchable controls."
+    }
+  }
+}
