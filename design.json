@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "project": "HonestyBites",
+    "purpose": "High-level design system guidance for a premium food app UI",
+    "version": "1.0",
+    "accent_update": {
+      "previous_accent": "teal/dark green",
+      "new_accent": "#E07856",
+      "palette_intent": "Warm terracotta/burnt orange with approachable, authentic, food-focused energy"
+    }
+  },
+  "design_principles": [
+    "Airy, clean, and welcoming with generous white space",
+    "Premium yet approachable; refined details without feeling cold",
+    "Food-first storytelling through large imagery and soft surfaces",
+    "Rounded geometry and soft shadows to feel friendly and tactile",
+    "Simple hierarchy that guides the eye from image to action"
+  ],
+  "layout": {
+    "grid": {
+      "type": "mobile",
+      "columns": 4,
+      "gutter": 12,
+      "outer_margin": 20,
+      "notes": "Use consistent edge alignment across sections; align cards and headers"
+    },
+    "safe_area": {
+      "top_padding": 12,
+      "bottom_padding": 16
+    },
+    "section_spacing": {
+      "stack_gap": 16,
+      "group_gap": 24,
+      "screen_padding": 20
+    }
+  },
+  "spacing_scale": {
+    "unit": 4,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32,
+    "xxxl": 40
+  },
+  "radii": {
+    "xs": 8,
+    "sm": 12,
+    "md": 16,
+    "lg": 24,
+    "xl": 28,
+    "card": 24,
+    "pill": 999
+  },
+  "elevation": {
+    "card": {
+      "shadow_color": "rgba(31,28,25,0.10)",
+      "shadow_blur": 20,
+      "shadow_y": 8,
+      "shadow_x": 0
+    },
+    "floating": {
+      "shadow_color": "rgba(31,28,25,0.16)",
+      "shadow_blur": 28,
+      "shadow_y": 12,
+      "shadow_x": 0
+    }
+  },
+  "typography": {
+    "font_family": "SF Pro Text, SF Pro Display, Inter, system-ui, sans-serif",
+    "letter_spacing": {
+      "tight": -0.2,
+      "normal": 0,
+      "wide": 0.2
+    },
+    "type_scale": {
+      "display": {
+        "size": 28,
+        "line_height": 34,
+        "weight": 700
+      },
+      "title": {
+        "size": 20,
+        "line_height": 26,
+        "weight": 600
+      },
+      "subtitle": {
+        "size": 16,
+        "line_height": 22,
+        "weight": 600
+      },
+      "body": {
+        "size": 14,
+        "line_height": 20,
+        "weight": 400
+      },
+      "caption": {
+        "size": 12,
+        "line_height": 16,
+        "weight": 400
+      },
+      "micro": {
+        "size": 10,
+        "line_height": 14,
+        "weight": 400
+      }
+    }
+  },
+  "color_palette": {
+    "brand": {
+      "primary": "#E07856",
+      "primary_dark": "#D8663E",
+      "primary_light": "#F3B29E",
+      "primary_muted": "#F9E2DA"
+    },
+    "neutrals": {
+      "ink": "#1F1C19",
+      "ink_soft": "#3B342F",
+      "text_secondary": "#6F6A64",
+      "text_tertiary": "#9A938C",
+      "border": "#E6E0DA",
+      "divider": "#EFEAE4",
+      "surface": "#FFFFFF",
+      "surface_alt": "#F7F4F1",
+      "background": "#F3F1EE"
+    },
+    "states": {
+      "success": "#3FA66B",
+      "warning": "#E0A94A",
+      "error": "#D9534F",
+      "info": "#4C89E6"
+    }
+  },
+  "iconography": {
+    "style": "Rounded line icons with minimal fill",
+    "stroke_width": 1.5,
+    "sizes": [16, 20, 24],
+    "color": "ink_soft",
+    "active_color": "brand.primary"
+  },
+  "imagery": {
+    "style": "High-quality, vibrant food photography and hero illustrations",
+    "treatment": "Soft rounded corners with subtle shadow, avoid harsh borders",
+    "composition": "Food centered and large; background kept clean",
+    "overlay": "Use translucent white or warm tint overlays for legibility"
+  },
+  "components": {
+    "app_bar": {
+      "height": 56,
+      "layout": "Left avatar or back button, centered or left title, right icon button",
+      "background": "surface",
+      "title_style": "title",
+      "icon_button": {
+        "size": 36,
+        "radius": "pill",
+        "background": "surface",
+        "border": "divider"
+      }
+    },
+    "search_field": {
+      "height": 44,
+      "radius": "pill",
+      "background": "surface",
+      "border": "divider",
+      "placeholder_color": "text_tertiary",
+      "icon": "magnifier left",
+      "padding": "12 left/right, 10 top/bottom"
+    },
+    "section_header": {
+      "layout": "Left title, right action link",
+      "title_style": "subtitle",
+      "action_style": "caption",
+      "spacing_below": 12
+    },
+    "chip": {
+      "height": 34,
+      "radius": "pill",
+      "padding": "12 horizontal",
+      "inactive": {
+        "background": "surface",
+        "border": "border",
+        "text_color": "text_secondary"
+      },
+      "active": {
+        "background": "brand.primary",
+        "text_color": "surface",
+        "border": "brand.primary"
+      }
+    },
+    "primary_button": {
+      "height": 48,
+      "radius": "pill",
+      "background": "brand.primary",
+      "text_color": "surface",
+      "text_style": "subtitle",
+      "shadow": "floating"
+    },
+    "secondary_button": {
+      "height": 44,
+      "radius": "pill",
+      "background": "surface",
+      "border": "border",
+      "text_color": "brand.primary",
+      "text_style": "subtitle"
+    },
+    "icon_button": {
+      "size": 36,
+      "radius": "pill",
+      "background": "surface",
+      "border": "divider",
+      "icon_color": "ink_soft",
+      "active_icon_color": "brand.primary"
+    },
+    "floating_action": {
+      "size": 40,
+      "radius": "pill",
+      "background": "surface",
+      "shadow": "floating",
+      "icon_color": "brand.primary"
+    },
+    "content_card": {
+      "radius": "card",
+      "background": "surface",
+      "padding": 16,
+      "shadow": "card",
+      "layout": "Large image, title, metadata row, action row"
+    },
+    "image_card": {
+      "height": 180,
+      "radius": "card",
+      "overlay": "soft translucent gradient for legibility",
+      "favorite_button": {
+        "position": "top-right",
+        "style": "icon_button",
+        "active_color": "brand.primary"
+      }
+    },
+    "rating_row": {
+      "icon": "star",
+      "icon_color": "brand.primary",
+      "text_style": "caption",
+      "spacing": 6
+    },
+    "pill_tabs": {
+      "height": 36,
+      "radius": "pill",
+      "gap": 8,
+      "active": {
+        "background": "surface",
+        "text_color": "ink"
+      },
+      "inactive": {
+        "background": "surface_alt",
+        "text_color": "text_secondary"
+      }
+    },
+    "bottom_nav": {
+      "height": 64,
+      "background": "surface",
+      "radius": "pill",
+      "shadow": "floating",
+      "item_size": 44,
+      "active_item": {
+        "background": "brand.primary",
+        "icon_color": "surface"
+      },
+      "inactive_item": {
+        "background": "surface",
+        "icon_color": "text_secondary"
+      }
+    },
+    "profile_avatar": {
+      "size": 72,
+      "radius": "pill",
+      "border": "surface_alt",
+      "shadow": "card"
+    },
+    "stat_block": {
+      "layout": "number above label",
+      "number_style": "subtitle",
+      "label_style": "caption",
+      "alignment": "center",
+      "divider": "divider"
+    },
+    "list_item": {
+      "height": 56,
+      "padding": "12 horizontal",
+      "radius": "md",
+      "background": "surface",
+      "icon_size": 20,
+      "text_style": "body"
+    },
+    "toast": {
+      "height": 44,
+      "radius": "pill",
+      "background": "ink",
+      "text_color": "surface",
+      "text_style": "caption"
+    }
+  },
+  "content_guidelines": {
+    "tone": "Warm, confident, and inviting",
+    "copy_length": "Short, digestible lines; avoid long paragraphs",
+    "labels": "Prefer verbs for actions (Book, Share, View)"
+  },
+  "accessibility": {
+    "min_tap_size": 44,
+    "contrast_ratio": "Aim for 4.5:1 on text; 3:1 on large type",
+    "states": "Provide visual change for hover/pressed/disabled",
+    "text_scaling": "Support dynamic type with line-height adjustments"
+  },
+  "motion": {
+    "duration_fast": 150,
+    "duration_normal": 220,
+    "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "principle": "Subtle, soft transitions that reinforce premium feel"
+  }
+}
